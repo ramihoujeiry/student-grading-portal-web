@@ -204,7 +204,7 @@
   .meter{height:8px;background:rgba(8,14,20,.7);border-radius:5px;overflow:hidden;margin-top:10px}
   .meter-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--amber) 55%,var(--red));border-radius:5px;transition:width .25s}
 </style>
-  <script type="module" crossorigin src="/student-grading-portal-web/assets/index-CZX-lfxz.js"></script>
+  <script type="module" crossorigin src="/student-grading-portal-web/assets/index-9ExnFsQ0.js"></script>
   <link rel="modulepreload" crossorigin href="/student-grading-portal-web/assets/vendor-vue-CxFK-cW8.js">
   <link rel="modulepreload" crossorigin href="/student-grading-portal-web/assets/vendor-firebase-BIFz2zAf.js">
 </head>
@@ -732,8 +732,22 @@
         <p class="muted" style="margin:4px 2px 12px">Select a student and scope, then launch the AI feedback report. Ports Android AIFeedbackHubActivity.</p>
         <div class="card" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end">
           <div style="flex:2 1 200px;min-width:180px"><label>Student
-            <select v-model="aiStudentId" aria-label="Hub student"><option value="">Select a student…</option><option v-for="s in students" :key="s.id" :value="s.id">{{s.name}}</option></select></div>
+            <select v-model="aiStudentId" @change="onAiHubStudentChange()" aria-label="Hub student"><option value="">Select a student…</option><option v-for="s in students" :key="s.id" :value="s.id">{{s.name}}</option></select></div>
           <button class="btn sm" @click="runAIForStudent">Generate AI Feedback</button>
+        </div>
+        <div v-if="aiStudentId && aiHubEvals.length" class="card" style="margin-top:10px">
+          <label style="font-weight:600">Trips to include</label>
+          <div style="display:flex;gap:8px;margin:6px 0">
+            <button class="btn ghost sm" @click="aiSelectAllTrips">All</button>
+            <button class="btn ghost sm" @click="aiSelectNoTrips">None</button>
+          </div>
+          <div style="max-height:220px;overflow:auto;border:1px solid var(--line);border-radius:8px;padding:6px">
+            <label v-for="e in aiHubEvals" :key="e.id" style="display:flex;align-items:center;gap:8px;padding:4px 2px;font-size:12px">
+              <input type="checkbox" :checked="aiSelectedEvals === null || (Array.isArray(aiSelectedEvals) && aiSelectedEvals.includes(e.id))" @change="toggleAiTrip(e.id, $event.target.checked)" />
+              <span>{{fmtDate(e.date)}} · {{e.aircraftType}} · {{e.phaseName}} {{e.tripNumber}} · grade {{e.finalGrade != null ? e.finalGrade : '-'}} · {{e.overallMifStatus}}</span>
+            </label>
+          </div>
+          <div class="muted" style="margin-top:6px;font-size:11px">{{aiSelectedTripCount}} of {{aiHubEvals.length}} trips selected</div>
         </div>
         <div class="card" v-if="aiStudentId" style="margin-top:12px">
           <h3>AI Feedback</h3>
