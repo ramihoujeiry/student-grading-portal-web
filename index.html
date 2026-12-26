@@ -257,114 +257,11 @@
     .mannote{background:#f4f4f4!important;color:#000!important;border:1px solid #ccc!important}
     *{text-shadow:none!important}
   }
-/* ===== Redesign step 2: Dashboard, Evaluations, New Evaluation ===== */
-.page-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:16px}
-.page-head h1{margin:0;font-size:24px;letter-spacing:-.015em;font-weight:700;line-height:1.15}
-.page-head .sub{color:var(--muted);font-size:12.5px;margin-top:4px}
-.page-head .sp{flex:1}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
-.kpi{background:linear-gradient(180deg,var(--panel),#0d1721);border:1px solid var(--line-soft);border-radius:var(--r);padding:14px 16px 15px;min-height:104px}
-.kpi .k{display:flex;align-items:center;justify-content:space-between;color:var(--text-2);font-size:12px;font-weight:500}
-.kpi .k .ic{width:15px;height:15px;flex-basis:15px;color:#6f8da3}
-.kpi .n{font-family:var(--mono);font-size:29px;font-weight:700;letter-spacing:-.02em;margin-top:6px;line-height:1.05}
-.kpi .d{font-size:11px;color:var(--muted);margin-top:5px}
-.kpi .d b{color:var(--teal);font-weight:600}
-.split{display:flex;height:5px;border-radius:4px;overflow:hidden;background:var(--panel-3);margin-top:9px;gap:2px}
-.split i{display:block;height:100%;border-radius:4px}
-.split .g{background:var(--green)} .split .r{background:var(--red);flex:1}
-.filters{display:flex;align-items:flex-end;gap:12px;margin-bottom:18px;flex-wrap:wrap}
-.fld{display:flex;flex-direction:column;gap:5px;min-width:0}
-.fld > span{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.inp{display:flex;align-items:center;gap:8px;height:38px;padding:0 11px;border-radius:9px;border:1px solid var(--line);background:var(--panel);font-size:13px;color:var(--text);white-space:nowrap}
-.inp .ic{width:15px;height:15px;flex-basis:15px;color:var(--muted)}
-.fld > .inp,.fld > input,.fld > select{width:100%}
-.inp.search{flex:1;min-width:0;color:var(--muted)}
-.filters .sp{flex:1}
-.filters .clear{font-size:12px;color:var(--teal);padding:0 4px 10px;cursor:pointer;background:none;border:none}
-.sec-head{display:flex;align-items:center;gap:10px;margin:0 2px 10px}
-.sec-head h2{margin:0;font-size:14.5px;font-weight:650;letter-spacing:-.005em}
-.sec-head .count{font-family:var(--mono);font-size:10.5px;color:var(--muted);border:1px solid var(--line-soft);border-radius:20px;padding:2px 8px}
-.sec-head .sp{flex:1}
-.sec-head a{font-size:12px;color:var(--teal);text-decoration:none;font-weight:600;cursor:pointer;background:none;border:none}
-.ready{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:24px}
-.rcard{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--r);padding:14px 16px 14px;position:relative}
-.rcard.attn{border-color:rgba(255,107,107,.28);background:linear-gradient(180deg,rgba(255,107,107,.055),transparent 55%),var(--panel)}
-.rcard .top{display:flex;align-items:center;gap:8px}
-.rcard .name{font-size:14.5px;font-weight:650;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rcard .metrics{display:flex;align-items:baseline;gap:14px;margin-top:11px}
-.rcard .avg{font-family:var(--mono);font-size:25px;font-weight:700;letter-spacing:-.02em}
-.rcard .avg small{display:block;font-family:var(--sans);font-size:10.5px;font-weight:500;color:var(--muted);letter-spacing:0}
-.rcard .avg.bad{color:var(--red)} .rcard .avg.warn{color:var(--amber)} .rcard .avg.good{color:var(--green)}
-.rcard .mt{font-size:11.5px;color:var(--text-2);line-height:1.45}
-.rcard .mt b{display:block;font-weight:600;color:var(--text);font-size:12px}
-.rcard .trend{display:inline-flex;align-items:center;gap:4px}
-.rcard .trend.down{color:var(--red)} .rcard .trend.up{color:var(--green)} .rcard .trend.flat{color:var(--text-2)}
-.rcard .bar{height:4px;border-radius:4px;background:var(--panel-3);margin-top:12px;position:relative;overflow:hidden}
-.rcard .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:linear-gradient(90deg,var(--teal),#2aa8a0)}
-.rcard.attn .bar i{background:linear-gradient(90deg,var(--red),#d95858)}
-.rcard .foot{display:flex;justify-content:space-between;margin-top:6px;font-size:10.5px;color:var(--muted)}
-.tbl{width:100%;border-collapse:separate;border-spacing:0;background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--r);overflow:hidden}
-.tbl th{font-family:var(--mono);font-size:9.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 16px;background:#0c1620;border-bottom:1px solid var(--line-soft)}
-.tbl td{padding:11px 16px;font-size:13px;border-bottom:1px solid var(--line-soft);vertical-align:middle;color:var(--text-2)}
-.tbl tr:last-child td{border-bottom:none}
-.tbl td.name{color:var(--text);font-weight:600}
-.tbl td .sub{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:330px}
-.tbl td.num{font-family:var(--mono);font-size:13px;color:var(--text)}
-.tbl td.num.bad{color:var(--red)} .tbl td.num.mid{color:var(--amber)} .tbl td.num.good{color:var(--green)}
-.tbl td .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px}
-.dot.g{background:var(--green)} .dot.r{background:var(--red)}
-.tbl .more{color:var(--muted);text-align:right}
-.tbl-foot{display:flex;align-items:center;gap:8px;margin-top:10px;color:var(--muted);font-size:11.5px;padding:0 2px}
-.tbl-foot .sp{flex:1}
-/* new eval */
-.ev-grid{display:flex;gap:18px;align-items:flex-start}
-.ev-left{flex:1;min-width:0}
-.ev-right{width:300px;flex:0 0 300px}
-.panel{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--r);padding:16px 18px;margin-bottom:14px}
-.panel .ph{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-.panel .ph .step{width:20px;height:20px;border-radius:6px;background:var(--teal-soft);border:1px solid var(--teal-line);color:var(--teal);display:grid;place-items:center;font-family:var(--mono);font-size:10px;font-weight:700}
-.panel .ph h3{margin:0;font-size:13.5px;font-weight:650}
-.panel .ph .hint{margin-left:auto;font-size:11px;color:var(--muted)}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px 14px}
-.form-grid .full{grid-column:1/-1}
-.mg-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line-soft)}
-.mg-row:first-of-type{border-top:none;padding-top:2px}
-.mg-row .mname{flex:1;min-width:0}
-.mg-row .mname b{display:block;font-size:13.5px;font-weight:600;color:var(--text)}
-.mg-row .mname span{font-size:11px;color:var(--muted)}
-.req{display:inline-flex;align-items:center;gap:5px;font-family:var(--mono);font-size:10.5px;color:var(--text-2);border:1px solid var(--line);background:var(--bg2);border-radius:6px;padding:2px 7px}
-.grades{display:flex;gap:5px}
-.grade{width:58px;height:42px;border-radius:9px;border:1px solid var(--line);background:var(--bg2);color:var(--text-2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;font-family:var(--mono);font-size:13px;font-weight:600;line-height:1;cursor:pointer}
-.grade small{font-family:var(--sans);font-size:7.5px;font-weight:500;color:var(--muted);letter-spacing:.01em;white-space:nowrap}
-.grade.sel{background:var(--teal);border-color:var(--teal);color:var(--teal-ink)}
-.grade.sel small{color:rgba(5,34,31,.75)}
-.grade.sel.low{background:var(--red);border-color:var(--red);color:#2a0707}
-.grade.sel.low small{color:rgba(42,7,7,.7)}
-.sum{background:linear-gradient(180deg,#122230,#0e1a25);border:1px solid var(--teal-line);border-radius:var(--r);padding:16px 18px;position:sticky;top:0}
-.sum .kicker{color:var(--teal);opacity:.85;font-family:var(--mono);font-size:10px;letter-spacing:.11em;text-transform:uppercase}
-.sum .big{font-family:var(--mono);font-size:46px;font-weight:700;letter-spacing:-.03em;line-height:1;margin-top:8px}
-.sum .big small{font-family:var(--sans);font-size:11px;font-weight:500;color:var(--muted);letter-spacing:0;display:block;margin-bottom:6px}
-.sum .row{display:flex;align-items:center;gap:8px;margin-top:11px;flex-wrap:wrap}
-.sum .hint{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.45}
-.sum .sep{height:1px;background:var(--line-soft);margin:14px 0}
-.sum .kv{display:flex;justify-content:space-between;gap:10px;font-size:12px;margin-bottom:7px}
-.sum .kv span{color:var(--muted)}
-.sum .kv b{font-weight:600;color:var(--text)}
-.sum .actions{display:flex;flex-direction:column;gap:8px;margin-top:14px}
-.sum .actions .btn{justify-content:center;height:38px}
-.sum .actions .row2{display:flex;gap:8px}
-.sum .actions .row2 .btn{flex:1;height:34px}
-.suggest{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--text-2);background:var(--teal-soft);border:1px solid var(--teal-line);border-radius:8px;padding:7px 9px;margin-top:10px;line-height:1.35}
-.suggest .ic{width:13px;height:13px;flex-basis:13px;color:var(--teal)}
-.notes{width:100%;height:74px;border-radius:10px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-size:13px;font-family:inherit;padding:10px 12px;resize:none;line-height:1.45}
-@media (max-width:960px){.kpis{grid-template-columns:repeat(2,1fr)}.ready{grid-template-columns:1fr}.ev-grid{flex-direction:column}.ev-right{width:100%}.sum{position:static}.filters{flex-direction:column;align-items:stretch}.tbl{display:block;overflow-x:auto}}
-@media (max-width:640px){.kpi .n{font-size:23px}}
-
 </style>
 
 
 
-  <script type="module" crossorigin src="/student-grading-portal-web/assets/index-CCJhpMKI.js"></script>
+  <script type="module" crossorigin src="/student-grading-portal-web/assets/index-Bu-UIml8.js"></script>
   <link rel="modulepreload" crossorigin href="/student-grading-portal-web/assets/vendor-vue-CxFK-cW8.js">
   <link rel="modulepreload" crossorigin href="/student-grading-portal-web/assets/vendor-firebase-BIFz2zAf.js">
 </head>
@@ -429,11 +326,6 @@
       <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3.5v4M16 3.5v4"/></symbol>
       <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
       <symbol id="i-more" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></symbol>
-      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-      <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></symbol>
-      <symbol id="i-dots" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="19" cy="12" r="1.2" fill="currentColor"/></symbol>
-      <symbol id="i-import" viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m8 11 4 4 4-4"/><path d="M5 14v5.5h14V14"/></symbol>
-      <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 15V4"/><path d="m8 8 4-4 4 4"/><path d="M5 14v5.5h14V14"/></symbol>
     </svg>
     <a class="skip-link" href="#main-content">Skip to content</a>
 
@@ -507,69 +399,61 @@
       <main id="main-content" tabindex="-1">
       <!-- DASHBOARD -->
       <section v-show="tab==='dashboard'">
-        <div class="page-head">
-          <div>
-            <h1>Dashboard</h1>
-            <div class="sub">{{students.length}} cadets · {{stats.evals}} evaluations in {{activeYearResolved}}</div>
-          </div>
-          <span class="sp"></span>
-          <button class="btn primary" v-if="canEdit" @click="openNewEval"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>New Evaluation</button>
+        <div class="stats" style="margin-top:12px">
+          <div class="stat"><div class="n">{{stats.students}}</div><div class="l">Students</div></div>
+          <div class="stat"><div class="n">{{stats.instructors}}</div><div class="l">Instructors</div></div>
+          <div class="stat"><div class="n">{{stats.evals}}</div><div class="l">Evaluations</div></div>
+          <div class="stat"><div class="n" :class="gradeColor(stats.avg)">{{stats.avg}}</div><div class="l">Avg Grade</div></div>
+          <div class="stat"><div class="n good">{{stats.meets}}</div><div class="l">Meets Std</div></div>
+          <div class="stat"><div class="n bad">{{stats.below}}</div><div class="l">Below Std</div></div>
+          <div class="stat"><div class="n">{{dashTotalHours.toFixed(1)}}</div><div class="l">Total Hours</div></div>
+          <div class="stat"><div class="n">{{dashFilteredEvals.length}}</div><div class="l">Filtered</div></div>
         </div>
 
-        <div class="kpis">
-          <div class="kpi"><div class="k">Cadets<svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div><div class="n">{{stats.students}}</div><div class="d"><b>{{students.filter(s=>s.active!==false).length}} active</b> · {{students.filter(s=>s.active===false).length}} inactive</div></div>
-          <div class="kpi"><div class="k">Evaluations<svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg></div><div class="n">{{stats.evals}}</div><div class="d">{{dashFilteredEvals.length}} in current view</div></div>
-          <div class="kpi"><div class="k">Average grade<svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></div><div class="n" :class="gradeColor(stats.avg)">{{stats.avg}}</div>
-            <div class="split"><i class="g" :style="{width: (stats.meets+stats.below ? (stats.meets/(stats.meets+stats.below)*100)+'%' : '0%')}"></i><i class="r"></i></div>
-            <div class="d">{{stats.meets}} meet MIF · {{stats.below}} below MIF</div></div>
-          <div class="kpi"><div class="k">Flight hours<svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></div><div class="n">{{dashTotalHours.toFixed(1)}}</div><div class="d">Across filtered sorties</div></div>
+        <!-- Dashboard filters (scope the stats, readiness board and recent feed) -->
+        <div class="card" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-top:12px">
+          <div style="flex:2 1 200px;min-width:160px"><label>Student</label>
+            <select v-model="dashStudent" aria-label="Dashboard student filter"><option>All Cadets</option><option v-for="s in students" :key="s.id" :value="s.name">{{s.name}}</option></select></div>
+          <div style="flex:1 1 160px;min-width:140px"><label>Aircraft</label>
+            <select v-model="dashAircraft" aria-label="Dashboard aircraft filter"><option>All Aircraft</option><option v-for="a in aircraft" :key="a.id" :value="a.name">{{a.name}}</option></select></div>
+          <div style="flex:1 1 130px;min-width:120px"><label>From</label><input type="date" v-model="dashStart" aria-label="Dashboard from date" /></div>
+          <div style="flex:1 1 130px;min-width:120px"><label>To</label><input type="date" v-model="dashEnd" aria-label="Dashboard to date" /></div>
+          <button class="btn sm ghost" @click="dashStudent='All Cadets';dashAircraft='All Aircraft';dashStart='';dashEnd=''">Clear</button>
         </div>
 
-        <div class="filters">
-          <div class="fld" style="flex:2 1 200px;min-width:160px"><span>Cadet</span>
-            <select v-model="dashStudent" aria-label="Dashboard student filter" class="inp" style="padding:0 11px"><option>All Cadets</option><option v-for="s in students" :key="s.id" :value="s.name">{{s.name}}</option></select></div>
-          <div class="fld" style="flex:1 1 160px;min-width:140px"><span>Aircraft</span>
-            <select v-model="dashAircraft" aria-label="Dashboard aircraft filter" class="inp" style="padding:0 11px"><option>All Aircraft</option><option v-for="a in aircraft" :key="a.id" :value="a.name">{{a.name}}</option></select></div>
-          <div class="fld" style="flex:1 1 130px;min-width:120px"><span>From</span><input type="date" v-model="dashStart" aria-label="Dashboard from date" class="inp" /></div>
-          <div class="fld" style="flex:1 1 130px;min-width:120px"><span>To</span><input type="date" v-model="dashEnd" aria-label="Dashboard to date" class="inp" /></div>
-          <span class="sp"></span>
-          <button class="clear" @click="dashStudent='All Cadets';dashAircraft='All Aircraft';dashStart='';dashEnd=''">Clear filters</button>
-        </div>
-
-        <div class="sec-head"><h2>Class readiness</h2><span class="count">{{dashFilteredEvals.length}} eval(s) in view</span></div>
-        <div v-if="classReadiness.length" class="ready">
-          <div class="rcard" :class="{attn: r.readiness==='REMEDIAL'}" v-for="r in classReadiness" :key="r.id" @click="openStudent(students.find(s=>s.id===r.id))">
-            <div class="top">
-              <span class="name">{{r.name}}</span>
-              <span class="pill" :class="r.readiness==='READY'?'good':r.readiness==='REMEDIAL'?'bad':r.readiness==='RECOVERING'?'ok':'neutral'">{{readinessLabel(r.readiness)}}</span>
+        <!-- Class Readiness board: per-student verdict using the same engine as AI Feedback -->
+        <div class="topbar"><h2 style="margin:0">Class Readiness</h2><span class="spacer"></span>
+          <span class="muted" style="font-size:12px">{{dashFilteredEvals.length}} eval(s) in view</span></div>
+        <div v-if="classReadiness.length" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px">
+          <div class="card clickable" v-for="r in classReadiness" :key="r.id" @click="openStudent(students.find(s=>s.id===r.id))">
+            <div class="row" style="align-items:center">
+              <strong style="font-size:15px">{{r.name}}</strong>
+              <span class="spacer" style="flex:1"></span>
+              <span class="pill" :class="r.readiness==='READY'?'good':r.readiness==='REMEDIAL'?'bad':r.readiness==='RECOVERING'?'ok':'pending'">{{readinessLabel(r.readiness)}}</span>
             </div>
-            <div class="metrics">
-              <div class="avg" :class="r.readiness==='READY'?'good':r.readiness==='REMEDIAL'?'bad':''">{{r.avg}}<small>Avg grade</small></div>
-              <div class="mt"><b class="trend" :class="r.trend==='IMPROVING'?'up':r.trend==='DECLINING'?'down':'flat'">{{r.trend}}</b>{{r.weak}} weak maneuver(s)</div>
+            <div class="row nowrap" style="margin-top:8px;gap:8px">
+              <span class="muted">Avg {{r.avg}}</span>
+              <span class="pill" :class="r.trend==='IMPROVING'?'good':r.trend==='DECLINING'?'bad':'pending'">{{r.trend}}</span>
+              <span class="muted" v-if="r.weak">{{r.weak}} weak</span>
             </div>
-            <div class="bar"><i :style="{width: (parseFloat(r.avg)||0) + '%'}"></i></div>
-            <div class="foot"><span>{{(evalsByStudent[r.id]||[]).length}} trips</span><span>Last flight {{(evalsByStudent[r.id]||[]).length ? fmt((evalsByStudent[r.id]||[]).slice().sort((a,b)=>(b.date||0)-(a.date||0))[0].date) : '-'}}</span></div>
           </div>
         </div>
         <div v-else class="muted">No evaluations in {{activeYearResolved}} yet.</div>
 
-        <div class="sec-head"><h2>Recent evaluations</h2><span class="sp"></span><button v-if="!isViewer" @click="setTab('evaluations')" style="color:var(--teal);font-weight:600;font-size:12px;background:none;border:none;cursor:pointer">View all →</button></div>
-        <table class="tbl">
-          <thead><tr><th>Cadet</th><th>Sortie</th><th>Date</th><th>Instructor</th><th>Grade</th><th>MIF</th><th></th></tr></thead>
-          <tbody>
-            <tr v-for="e in dashRecent" :key="e.id" @click="openEval(e)" style="cursor:pointer">
-              <td class="name">{{e.studentName}}<span class="sub" v-if="e.tripNotes">{{e.tripNotes}}</span></td>
-              <td>{{e.aircraftType}} · {{e.phaseName}} {{e.tripNumber}}</td>
-              <td class="mono" style="font-size:12px">{{fmt(e.date)}}</td>
-              <td>{{e.instructorName}}</td>
-              <td class="num" :class="gradeColor(e.finalGrade)">{{e.finalGrade ? e.finalGrade.toFixed(1) : '-'}}</td>
-              <td><span class="pill" :class="statusColor(e.overallMifStatus)">{{statusLabel(e.overallMifStatus)}}</span></td>
-              <td class="more">⋯</td>
-            </tr>
-            <tr v-if="!dashRecent.length"><td colspan="7" class="muted">No evaluations match the current filters.</td></tr>
-          </tbody>
-        </table>
-        <div class="tbl-foot"><span>Showing {{dashRecent.length}} most recent of {{dashFilteredEvals.length}}</span><span class="sp"></span><span>Tap a row to open the evaluation</span></div>
+        <!-- Recent evaluations feed (newest-first) -->
+        <div class="topbar"><h2 style="margin:0">Recent Evaluations</h2><span class="spacer"></span>
+          <button class="btn sm ghost" v-if="!isViewer" @click="setTab('evaluations')">View all</button></div>
+        <ul class="list">
+          <li v-for="e in dashRecent" :key="e.id" class="clickable" @click="openEval(e)">
+            <div class="row nowrap">
+              <strong>{{e.studentName}} · {{e.aircraftType}} {{e.phaseName}} {{e.tripNumber}}</strong>
+              <span class="muted">{{fmt(e.date)}}</span>
+              <span class="pill" :class="gradeColor(e.finalGrade)">{{e.finalGrade ? e.finalGrade.toFixed(1) : '-'}}</span>
+              <span class="pill" :class="statusColor(e.overallMifStatus)">{{statusLabel(e.overallMifStatus)}}</span>
+            </div>
+          </li>
+          <li v-if="!dashRecent.length" class="muted">No evaluations match the current filters.</li>
+        </ul>
       </section>
 
       <!-- STUDENTS -->
@@ -651,58 +535,38 @@
 
       <!-- EVALUATIONS -->
       <section v-show="tab==='evaluations'">
-        <div class="page-head">
-          <div>
-            <h1>Evaluations</h1>
-            <div class="sub">{{evalsSortedByDate.length}} sorties in {{activeYearResolved}} · showing {{evStudent==='All Cadets'?'all cadets':evStudent}}</div>
-          </div>
-          <span class="sp"></span>
-          <button class="btn ghost" v-if="isAdmin" @click="openImport"><svg class="ic" aria-hidden="true"><use href="#i-import"/></svg>Import CSV</button>
-          <button class="btn ghost" @click="exportCSV"><svg class="ic" aria-hidden="true"><use href="#i-export"/></svg>Export CSV</button>
-          <button class="btn ghost" @click="printEvalList"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg>Print list</button>
-          <button class="btn primary" v-if="canEdit" @click="openNewEval"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg>New Evaluation</button>
+        <div class="topbar"><h2 style="margin:0">Evaluations · {{activeYearResolved}}</h2><span class="spacer"></span>
+          <button class="btn sm ghost" @click="exportCSV">Export CSV</button>
+          <button class="btn sm ghost" @click="printEvalList">Print PDF</button>
+          <button class="btn sm ghost" v-if="isAdmin" @click="openImport">Import CSV</button>
+          <button class="btn sm" v-if="canEdit" @click="openNewEval">+ New Evaluation</button></div>
+        <div class="card" style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:12px">
+          <div style="flex:2 1 240px;min-width:200px"><label>Search evaluations</label>
+            <input v-model="evSearch" aria-label="Search evaluations" placeholder="date, student, phase, instructor, aircraft…" style="width:100%" /></div>
+          <div style="flex:1;min-width:150px"><label>Student
+            <select v-model="evStudent" aria-label="Evaluations student filter"><option>All Cadets</option><option v-for="s in students" :key="s.id" :value="s.name">{{s.name}}</option></select></label></div>
+          <div style="flex:1;min-width:140px"><label>Aircraft
+            <select v-model="evAircraft" aria-label="Evaluations aircraft filter"><option>All Aircraft</option><option v-for="a in aircraft" :key="a.id" :value="a.name">{{a.name}}</option></select></label></div>
+          <div style="flex:1;min-width:140px"><label>Phase
+            <select v-model="evPhase" aria-label="Evaluations phase filter"><option>All Phases</option><option v-for="p in phaseOptions" :key="p" :value="p">{{p}}</option></select></label></div>
+          <div style="flex:1;min-width:140px"><label>School Year
+            <select v-model="evYear" aria-label="Evaluations school-year filter"><option>All Years</option><option v-for="yr in years" :key="yr" :value="yr">{{yr}}</option></select></label></div>
+          <button class="btn sm ghost" @click="evStudent='All Cadets';evAircraft='All Aircraft';evPhase='All Phases';evYear='All Years';evSearch=''">Clear</button>
         </div>
-
-        <div class="filters">
-          <div class="fld" style="flex:1;min-width:200px"><span>Search</span>
-            <input v-model="evSearch" aria-label="Search evaluations" placeholder="Search date, cadet, phase, instructor, aircraft…" class="inp" /></div>
-          <div class="fld" style="width:150px"><span>Cadet</span>
-            <select v-model="evStudent" aria-label="Evaluations student filter" class="inp" style="padding:0 11px"><option>All Cadets</option><option v-for="s in students" :key="s.id" :value="s.name">{{s.name}}</option></select></div>
-          <div class="fld" style="width:135px"><span>Aircraft</span>
-            <select v-model="evAircraft" aria-label="Evaluations aircraft filter" class="inp" style="padding:0 11px"><option>All Aircraft</option><option v-for="a in aircraft" :key="a.id" :value="a.name">{{a.name}}</option></select></div>
-          <div class="fld" style="width:130px"><span>Phase</span>
-            <select v-model="evPhase" aria-label="Evaluations phase filter" class="inp" style="padding:0 11px"><option>All Phases</option><option v-for="p in phaseOptions" :key="p" :value="p">{{p}}</option></select></div>
-          <div class="fld" style="width:125px"><span>Year</span>
-            <select v-model="evYear" aria-label="Evaluations school-year filter" class="inp" style="padding:0 11px"><option>All Years</option><option v-for="yr in years" :key="yr" :value="yr">{{yr}}</option></select></div>
-          <button class="clear" @click="evStudent='All Cadets';evAircraft='All Aircraft';evPhase='All Phases';evYear='All Years';evSearch=''">Clear</button>
-        </div>
-
-        <table class="tbl">
-          <thead><tr><th>Cadet &amp; notes</th><th>Sortie</th><th>Date</th><th>Instructor</th><th>Grade</th><th>MIF status</th><th></th></tr></thead>
-          <tbody>
-            <tr v-for="e in evalsSortedByDate" :key="e.id" @click="openEval(e)" style="cursor:pointer">
-              <td class="name">{{e.studentName}}<span class="sub" v-if="e.tripNotes">{{e.tripNotes}}</span></td>
-              <td>{{e.aircraftType}} · {{e.phaseName}} {{e.tripNumber}}</td>
-              <td class="mono" style="font-size:12px">{{fmt(e.date)}}</td>
-              <td>{{e.instructorName}}</td>
-              <td class="num" :class="gradeColor(e.finalGrade)">{{e.finalGrade ? e.finalGrade.toFixed(1) : '-'}}</td>
-              <td><span class="pill" :class="statusColor(e.overallMifStatus)"><span class="dot" :class="e.overallMifStatus && e.overallMifStatus.toLowerCase().includes('below')?'r':'g'"></span>{{statusLabel(e.overallMifStatus)}}</span></td>
-              <td class="more" @click.stop>
-                <details style="position:relative;display:inline-block">
-                  <summary style="list-style:none;cursor:pointer;color:var(--muted);padding:4px 6px;border-radius:6px" aria-label="Row actions">⋯</summary>
-                  <div style="position:absolute;right:0;top:24px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:6px;min-width:130px;z-index:20;display:flex;flex-direction:column;gap:4px;box-shadow:0 8px 24px rgba(0,0,0,.4)">
-                    <button class="btn sm ghost" style="justify-content:flex-start" @click="openEval(e)">Open</button>
-                    <button class="btn sm ghost" style="justify-content:flex-start" @click="printEval(e)">Print PDF</button>
-                    <button class="btn sm ghost" v-if="isAdmin" style="justify-content:flex-start" @click="editTrip(e)">Edit</button>
-                    <button class="btn sm danger" v-if="isAdmin" style="justify-content:flex-start" @click="deleteEval(e)">Delete</button>
-                  </div>
-                </details>
-              </td>
-            </tr>
-            <tr v-if="!evalsSortedByDate.length"><td colspan="7" class="muted">No evaluations for {{activeYearResolved}}.</td></tr>
-          </tbody>
-        </table>
-        <div class="tbl-foot"><span>Showing <b style="color:var(--text);font-weight:600">{{evalsSortedByDate.length}}</b> of {{evalsSortedByDate.length}} evaluations</span><span class="sp"></span><span>Row menu: Edit · Print PDF · Delete</span></div>
+        <ul class="list">
+          <li v-for="e in evalsSortedByDate" :key="e.id" class="clickable" @click="openEval(e)">
+            <div class="row nowrap">
+              <strong>{{e.studentName}} · {{e.aircraftType}} {{e.phaseName}} {{e.tripNumber}}</strong>
+              <span class="muted">{{fmt(e.date)}} · {{e.instructorName}}</span>
+              <span class="pill" :class="gradeColor(e.finalGrade)">{{e.finalGrade ? e.finalGrade.toFixed(1) : '-'}}</span>
+              <span class="pill" :class="statusColor(e.overallMifStatus)">{{statusLabel(e.overallMifStatus)}}</span>
+              <span class="spacer" style="flex:1"></span>
+              <button class="btn sm danger" v-if="isAdmin" @click.stop="deleteEval(e)">Delete</button>
+            </div>
+            <div class="muted" v-if="e.tripNotes">{{e.tripNotes}}</div>
+          </li>
+        </ul>
+        <div v-if="!evalsSortedByDate.length" class="muted">No evaluations for {{activeYearResolved}}.</div>
       </section>
 
       <!-- ANNOUNCEMENTS -->
@@ -1045,98 +909,86 @@
 
   <!-- EVALUATION MODAL -->
 
-  <!-- NEW EVALUATION (full page, step 2 redesign) -->
   <div class="modal-mask fullscreen" v-if="loggedIn && showEvalModal" @click.self="showEvalModal=false">
-    <div class="modal full" style="background:var(--bg)">
-      <div class="page-head" style="margin-bottom:14px">
-        <div>
-          <button class="btn ghost sm" style="margin-bottom:8px" @click="showEvalModal=false"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg>Evaluations</button>
-          <h1 style="margin:0;font-size:24px;letter-spacing:-.015em">New Evaluation</h1>
-          <div class="sub" style="color:var(--muted);font-size:12.5px;margin-top:4px">{{ (students.find(s=>s.id===evalForm.studentId)||{}).name || 'Select a cadet' }} · {{evalForm.aircraftType || '—'}} · {{evalForm.phaseName || '—'}} · {{evalForm.tripNumber || '—'}}</div>
+    <div class="modal full">
+      <h2>New Evaluation</h2>
+      <label>Aircraft
+      <select v-model="evalForm.aircraftType" @change="onEvalContextFieldChange()" aria-label="Evaluation aircraft">
+        <option value="">— select aircraft —</option>
+        <option v-for="a in aircraft" :key="a.id" :value="a.name">{{a.name}}</option>
+      </select></label>
+      <label>Student
+      <select v-model="evalForm.studentId" @change="onEvalContextFieldChange()" aria-label="Evaluation student"><option value="">— select student —</option><option v-for="s in activeStudents" :key="s.id" :value="s.id">{{s.name}}</option></select></label>
+      <label>Instructor
+      <select v-model="evalForm.instructorName" aria-label="Evaluation instructor">
+        <option value="">— select instructor —</option>
+        <option v-for="i in activeInstructors" :key="i.id" :value="i.name">{{i.name}}</option>
+      </select></label>
+      <div class="row" style="gap:10px">
+        <div style="flex:1">
+          <label>Phase
+          <select v-model="evalForm.phaseName" @change="onEvalContextFieldChange()" aria-label="Evaluation phase">
+            <option value="">— select phase —</option>
+            <option v-for="t in mifTables.filter(x=>x.aircraftType===evalForm.aircraftType)" :key="t.id" :value="t.phaseName">{{t.phaseName}}</option>
+          </select></label>
+        </div>
+        <div style="flex:1">
+          <label>Trip number <span class="muted" style="text-transform:none;letter-spacing:0">· Sortie number</span>
+          <select v-model="evalForm.tripNumber" @change="onEvalContextChange()" aria-label="Evaluation trip number">
+            <option value="">— select trip —</option>
+            <option v-for="st in tripOptions" :key="st" :value="st">{{st}}</option>
+          </select></label>
         </div>
       </div>
-
-      <div class="ev-grid">
-        <div class="ev-left">
-          <div class="panel">
-            <div class="ph"><span class="step">1</span><h3>Sortie details</h3><span class="hint">All fields required except notes</span></div>
-            <div class="form-grid">
-              <div class="fld"><span>Cadet</span>
-                <select v-model="evalForm.studentId" @change="onEvalContextFieldChange()" aria-label="Evaluation student" class="inp" style="padding:0 11px"><option value="">— select student —</option><option v-for="s in activeStudents" :key="s.id" :value="s.id">{{s.name}}</option></select></div>
-              <div class="fld"><span>Instructor</span>
-                <select v-model="evalForm.instructorName" aria-label="Evaluation instructor" class="inp" style="padding:0 11px"><option value="">— select instructor —</option><option v-for="i in activeInstructors" :key="i.id" :value="i.name">{{i.name}}</option></select></div>
-              <div class="fld"><span>Aircraft</span>
-                <select v-model="evalForm.aircraftType" @change="onEvalContextFieldChange()" aria-label="Evaluation aircraft" class="inp" style="padding:0 11px"><option value="">— select aircraft —</option><option v-for="a in aircraft" :key="a.id" :value="a.name">{{a.name}}</option></select></div>
-              <div class="fld"><span>Phase</span>
-                <select v-model="evalForm.phaseName" @change="onEvalContextFieldChange()" aria-label="Evaluation phase" class="inp" style="padding:0 11px"><option value="">— select phase —</option><option v-for="t in mifTables.filter(x=>x.aircraftType===evalForm.aircraftType)" :key="t.id" :value="t.phaseName">{{t.phaseName}}</option></select></div>
-              <div class="fld"><span>Trip number</span>
-                <select v-model="evalForm.tripNumber" @change="onEvalContextChange()" aria-label="Evaluation trip number" class="inp" style="padding:0 11px"><option value="">— select trip —</option><option v-for="st in tripOptions" :key="st" :value="st">{{st}}</option></select></div>
-              <div class="fld"><span>Date</span><input type="date" v-model="evalForm.date" @change="onEvalDateChange" class="inp" /></div>
-              <div class="fld"><span>Duration (hr : min)</span>
-                <div class="row nowrap" style="gap:6px;margin-top:0">
-                  <select v-model="durationH" @change="onDurationChange" class="dur" style="flex:1" aria-label="Duration hours"><option v-for="h in 13" :key="h" :value="String(h-1).padStart(2,'0')">{{String(h-1).padStart(2,'0')}}</option></select>
-                  <span style="font-weight:700">:</span>
-                  <select v-model="durationM" @change="onDurationChange" class="dur" style="flex:1" aria-label="Duration minutes"><option v-for="m in ['00','05','10','15','20','25','30','35','40','45','50','55']" :key="m" :value="m">{{m}}</option></select>
-                </div></div>
-              <div class="fld"><span>Flight year</span><div class="fy" title="Auto from date">{{evalForm.flightYear}}</div></div>
-            </div>
-            <div class="suggest"><svg class="ic" aria-hidden="true"><use href="#i-spark"/></svg>Next trip suggested automatically after the last graded sortie. You can still change it.</div>
-          </div>
-
-          <div class="panel">
-            <div class="ph"><span class="step">2</span><h3>Maneuver grades</h3><span class="hint" v-if="evalForm.maneuverGrades.length">{{evalForm.maneuverGrades.length}} maneuvers · required MIF from {{evalForm.phaseName}} {{evalForm.tripNumber}} sheet</span></div>
-            <div v-if="evalForm.maneuverGrades.length">
-              <div class="mg-row" v-for="(m,idx) in evalForm.maneuverGrades" :key="m.name">
-                <div class="mname"><b>{{m.name}}</b><span>Weight {{m.factor}}</span></div>
-                <span class="req">MIF ≥ {{m.requiredMif}}</span>
-                <div class="grades">
-                  <button class="grade" v-for="n in [1,2,3,4]" :key="n" :class="[gradeBtnClass(m, n), {low: n < (m.requiredMif||0)}]" @click="toggleGrade(m, n)" :aria-label="gradeLabel(n)">{{n}}<small>{{({1:'Needs work',2:'Below',3:'Good',4:'Excellent'})[n]}}</small></button>
-                </div>
-              </div>
-              <div style="display:flex;align-items:center;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line-soft);flex-wrap:wrap">
-                <span class="kicker" style="margin-right:2px">Quick fill</span>
-                <button class="btn sm ghost" v-for="n in [1,2,3,4]" :key="n" @click="applyBulkGrade(n)">{{n}}</button>
-                <span class="sp" style="flex:1"></span>
-                <button class="btn sm ghost" @click="copyLastTrip"><svg class="ic" aria-hidden="true"><use href="#i-import"/></svg>Copy last trip</button>
-              </div>
-            </div>
-            <div v-else class="muted">Select an aircraft + phase that has a MIF table.</div>
-          </div>
-
-          <div class="panel">
-            <div class="ph"><span class="step">3</span><h3>Trip notes</h3><span class="hint">Optional · saved with the evaluation</span></div>
-            <!-- Uncontrolled on purpose: v-model here wrote to the reactive form on every
-                 keystroke, which re-rendered the entire app (all sections + grade rows) and
-                 made typing lag. The value is committed on idle (300ms), blur, and before
-                 save/print -- see onTripNotesInput / flushTripNotes in app.js. -->
-            <textarea ref="tripNotesEl" class="notes" @input="onTripNotesInput" @blur="flushTripNotes" placeholder="Coach comments, safety items, what to work on next…"></textarea>
+      <div class="row" style="gap:10px">
+        <div style="flex:1"><label>Date</label><input type="date" v-model="evalForm.date" @change="onEvalDateChange" style="height:42px" /></div>
+        <div style="flex:1"><label>Flight year</label><div class="fy" title="Auto from date">{{evalForm.flightYear}}</div></div>
+        <div style="flex:1">
+          <label>Duration (hr : min)</label>
+          <div class="row nowrap" style="gap:6px;margin-top:0">
+            <select v-model="durationH" @change="onDurationChange" class="dur" style="flex:1" aria-label="Duration hours">
+              <option v-for="h in 13" :key="h" :value="String(h-1).padStart(2,'0')">{{String(h-1).padStart(2,'0')}}</option>
+            </select>
+            <span style="font-weight:700">:</span>
+            <select v-model="durationM" @change="onDurationChange" class="dur" style="flex:1" aria-label="Duration minutes">
+              <option v-for="m in ['00','05','10','15','20','25','30','35','40','45','50','55']" :key="m" :value="m">{{m}}</option>
+            </select>
           </div>
         </div>
-
-        <div class="ev-right">
-          <div class="sum">
-            <div class="kicker">Live summary</div>
-            <div class="big"><small>Final grade</small><span :class="gradeColor(evalPreview.finalGrade||0)">{{evalPreview.finalGrade!=null?evalPreview.finalGrade.toFixed(1):'-'}}</span></div>
-            <div class="row">
-              <span class="pill" :class="statusColor(evalPreview.status)">{{evalPreview.status}}</span>
-              <span class="pill neutral">{{evalForm.maneuverGrades.filter(m=>m.studentGrade).length}} of {{evalForm.maneuverGrades.length}} graded</span>
-            </div>
-            <div class="hint">Below-MIF grades: {{evalPreview.failCount}}</div>
-            <div class="sep"></div>
-            <div class="kv"><span>Cadet</span><b>{{ (students.find(s=>s.id===evalForm.studentId)||{}).name || '—' }}</b></div>
-            <div class="kv"><span>Sortie</span><b>{{evalForm.aircraftType || '—'}} · {{evalForm.phaseName || '—'}} {{evalForm.tripNumber || ''}}</b></div>
-            <div class="kv"><span>Date</span><b class="mono">{{evalForm.date || '—'}}</b></div>
-            <div class="kv"><span>Duration</span><b class="mono">{{durationH}}:{{durationM}}</b></div>
-            <div class="actions">
-              <button class="btn" :disabled="saving" @click="saveEval">{{ saving ? 'Saving…' : 'Save Evaluation' }}</button>
-              <div class="row2">
-                <button class="btn ghost" @click="printFormEval"><svg class="ic" aria-hidden="true"><use href="#i-print"/></svg>Print PDF</button>
-                <button class="btn ghost" @click="showEvalModal=false">Cancel</button>
-              </div>
-            </div>
-            <div class="hint" style="text-align:center;margin-top:9px">If this trip already exists, you will be asked before it is replaced.</div>
+      </div>
+      <div class="preview" v-if="evalForm.maneuverGrades.length">
+        <div>
+          <div class="muted">Final grade</div>
+          <div class="big" :class="gradeColor(evalPreview.finalGrade||0)">{{evalPreview.finalGrade!=null?evalPreview.finalGrade.toFixed(2):'-'}}</div>
+        </div>
+        <div style="flex:1">
+          <span class="pill" :class="statusColor(evalPreview.status)">{{evalPreview.status}}</span>
+          <div class="muted" style="margin-top:4px">{{evalPreview.failCount}} maneuver(s) below required MIF</div>
+        </div>
+      </div>
+      <label>Maneuver Grades</label>
+      <div class="card" v-if="evalForm.maneuverGrades.length">
+        <div class="grade-row" v-for="(m,idx) in evalForm.maneuverGrades" :key="m.name" style="margin-bottom:12px">
+          <div class="maneuver-name" :class="{below:m.studentGrade && m.requiredMif!=null && m.studentGrade < m.requiredMif, meets:m.studentGrade && m.requiredMif!=null && m.studentGrade >= m.requiredMif}">
+            <span>{{m.name}}</span>
+            <span class="req">req MIF {{m.requiredMif}}</span>
+          </div>
+          <div class="grade-pick">
+            <button class="gx" v-for="n in [1,2,3,4]" :key="n" :class="gradeBtnClass(m, n)" @click="toggleGrade(m, n)">{{n}}</button>
           </div>
         </div>
+      </div>
+      <div v-else class="muted">Select an aircraft + phase that has a MIF table.</div>
+      <label>Trip Notes</label>
+      <!-- Uncontrolled on purpose: v-model here wrote to the reactive form on every
+           keystroke, which re-rendered the entire app (all sections + grade rows) and
+           made typing lag. The value is committed on idle (300ms), blur, and before
+           save/print -- see onTripNotesInput / flushTripNotes in app.js. -->
+      <textarea ref="tripNotesEl" @input="onTripNotesInput" @blur="flushTripNotes" placeholder="Coach comments, safety items…"></textarea>
+      <div class="modal-actions">
+        <button class="btn" :disabled="saving" @click="saveEval">{{ saving ? 'Saving…' : 'Save Evaluation' }}</button>
+        <button class="btn ghost" @click="printFormEval">Print PDF</button>
+        <button class="btn ghost" @click="showEvalModal=false">Cancel</button>
       </div>
     </div>
   </div>
