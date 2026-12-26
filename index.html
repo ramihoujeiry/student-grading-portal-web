@@ -204,7 +204,7 @@
   .meter{height:8px;background:rgba(8,14,20,.7);border-radius:5px;overflow:hidden;margin-top:10px}
   .meter-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--amber) 55%,var(--red));border-radius:5px;transition:width .25s}
 </style>
-  <script type="module" crossorigin src="/student-grading-portal-web/assets/index-DNfyRdbj.js"></script>
+  <script type="module" crossorigin src="/student-grading-portal-web/assets/index-D-nsThce.js"></script>
   <link rel="modulepreload" crossorigin href="/student-grading-portal-web/assets/vendor-vue-CxFK-cW8.js">
   <link rel="modulepreload" crossorigin href="/student-grading-portal-web/assets/vendor-firebase-BIFz2zAf.js">
 </head>
@@ -654,7 +654,7 @@
           <h3>Ask Your Grading Data</h3>
           <p class="muted" style="margin:4px 2px 12px">Ask a plain-English question about students, phases, MIF status or recent evaluations. Answers come from the live AI model over the data you already have access to.</p>
           <label>Your question</label>
-          <textarea v-model.lazy="askQuery" ref="askInput" rows="3" aria-label="Ask a question about your data" placeholder="e.g. Which students are currently below MIF this phase? / Summarize last week's evaluations. / Who needs the most attention?"></textarea>
+          <textarea v-model.lazy="askQuery" ref="askInput" rows="3" aria-label="Ask a question about your data" placeholder="e.g. Who needs the most attention? / How many hours did a student fly this month? / Which maneuvers fail most often? / Rank students by average grade / Which instructor has the most failed trips?"></textarea>
           <div style="margin-top:12px" class="row">
             <button class="btn" :disabled="askLoading" @click="askData">{{askLoading ? 'Thinking…' : 'Ask'}}</button>
             <button class="btn ghost" :disabled="!askResult" @click="askQuery='';askResult='';if($refs.askInput)$refs.askInput.value=''">Clear</button>
